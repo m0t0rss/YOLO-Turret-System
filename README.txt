@@ -83,3 +83,5 @@ Controls the servo motors
 
 🔄 Future improvement:
 Implement feedback from the servos for more accurate positioning.
+video work:
+ https://youtu.be/6AvGxFFgK4Y
